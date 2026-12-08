@@ -1,0 +1,47 @@
+A1: b'Salut' 83 53616c7574 b'Salut'
+{
+  "strat": "base64",
+  "rezultat": "FLAG{laborator_6_demo}",
+  "pasi": [
+    {
+      "strat": "base64",
+      "rezultat": "526b78425233747359574a76636d463062334a664e6c396b5a57317666513d3d"
+    },
+    {
+      "strat": "hex",
+      "rezultat": "RkxBR3tsYWJvcmF0b3JfNl9kZW1vfQ=="
+    },
+    {
+      "strat": "base64",
+      "rezultat": "FLAG{laborator_6_demo}"
+    }
+  ],
+  "xor_candidati_proba": [
+    {
+      "cheie": 42,
+      "text": "FLAG{xor_demo_cheie_42}"
+    }
+  ],
+  "hash_proba": {
+    "algoritm": "md5",
+    "parola_gasita": "lab6demo"
+  }
+}
+Fisa salvata: /mnt/data/laborator6/arsenal/forensics/fisa.json
+B1 foto: jpeg | ascuns: png
+B2 siruri: ['IHDR', '/IDATx', 'IEND', 'hT]O.', 'indiciu.txtArhiva demonstrativa: FLAG{zip_ascuns_demo}PK', 'hT]O.', 'indiciu.txtPK']
+B3 EXIF: {'Model': 'Imagine de test', 'Make': 'Laborator demonstrativ'} | GPS: (47.016666666666666, 28.833333333333332)
+B4 ZIP pozitie: 360 | fisiere: ['indiciu.txt']
+B6 mesaj recuperat: FLAG{ascuns_in_pixeli}
+....                                                                     [100%]
+=============================== warnings summary ===============================
+teste/test_decode.py::test_lsb
+  /mnt/data/laborator6/lsb.py:12: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+    canale = [v for pixel in img.getdata() for v in pixel]
+
+teste/test_decode.py::test_lsb
+  /mnt/data/laborator6/lsb.py:24: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+    canale = (v for pixel in img.convert('RGB').getdata() for v in pixel)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+4 passed, 2 warnings in 0.06s

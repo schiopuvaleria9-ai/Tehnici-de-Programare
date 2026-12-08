@@ -1,0 +1,15 @@
+{
+  "strat": "necunoscut",
+  "rezultat": "lfkmQREXuNOGEuIBOCOu\u001e\u0018W",
+  "pasi": [],
+  "xor_candidati_proba": [
+    {
+      "cheie": 42,
+      "text": "FLAG{xor_demo_cheie_42}"
+    }
+  ],
+  "hash_proba": {
+    "algoritm": "md5",
+    "parola_gasita": "lab6demo"
+  }
+}
